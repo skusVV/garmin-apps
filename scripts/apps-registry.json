@@ -172,6 +172,12 @@
       "name": "Waist - Tape Measure Log & Waist-to-Height",
       "type": "Watch App",
       "page": "apps/waist.html"
+    },
+    {
+      "id": "01c18144-f282-4010-a495-0c78103caa0c",
+      "name": "Hips - Hip Measurement Log & Tape Tracker",
+      "type": "Watch App",
+      "page": "apps/hips.html"
     }
   ]
 }
