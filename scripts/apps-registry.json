@@ -166,6 +166,12 @@
       "name": "Lab Plan - Cholesterol, apoB & LDL Journal",
       "type": "Watch App",
       "page": "apps/lab-plan.html"
+    },
+    {
+      "id": "7a867f23-c2e9-4e15-844c-be17972642db",
+      "name": "Waist - Tape Measure Log & Waist-to-Height",
+      "type": "Watch App",
+      "page": "apps/waist.html"
     }
   ]
 }
