@@ -178,6 +178,12 @@
       "name": "Hips - Hip Measurement Log & Tape Tracker",
       "type": "Watch App",
       "page": "apps/hips.html"
+    },
+    {
+      "id": "19ff8318-a5ef-4d83-bf5e-ca655f5113bf",
+      "name": "First Pistol Squat",
+      "type": "Watch App",
+      "page": "apps/pistol-squat.html"
     }
   ]
 }
