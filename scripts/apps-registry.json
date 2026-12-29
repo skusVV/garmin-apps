@@ -184,6 +184,12 @@
       "name": "First Pistol Squat",
       "type": "Watch App",
       "page": "apps/pistol-squat.html"
+    },
+    {
+      "id": "31223c2b-3b4e-472c-bcb9-529b42c2945a",
+      "name": "NSDR - Deep Rest & Yoga Nidra",
+      "type": "Watch App",
+      "page": "apps/nsdr.html"
     }
   ]
 }
