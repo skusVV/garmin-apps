@@ -190,6 +190,12 @@
       "name": "NSDR - Deep Rest & Yoga Nidra",
       "type": "Watch App",
       "page": "apps/nsdr.html"
+    },
+    {
+      "id": "dbe613d1-0cd5-43cd-848f-cf229c62918f",
+      "name": "First One-Arm Push-Up",
+      "type": "Watch App",
+      "page": "apps/one-arm-push-up.html"
     }
   ]
 }
