@@ -196,6 +196,12 @@
       "name": "First One-Arm Push-Up",
       "type": "Watch App",
       "page": "apps/one-arm-push-up.html"
+    },
+    {
+      "id": "04204e0d-70eb-48be-b220-c0503c88979b",
+      "name": "First Front Split",
+      "type": "Watch App",
+      "page": "apps/front-split.html"
     }
   ]
 }
