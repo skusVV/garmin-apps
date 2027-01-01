@@ -86,4 +86,4 @@ The published Connect IQ apps this site represents. [scripts/apps-registry.json]
 | Posture Pal: Smart Reminders | <https://apps.garmin.com/apps/58a6318f-8669-4561-8017-53217972d18d> |
 | Headache Log | <https://apps.garmin.com/apps/92f9721c-a906-4517-a0cd-cba4412036b2> |
 | Symptom Tracker | <https://apps.garmin.com/apps/8de4ab53-66c8-431b-9914-27658771a1d3> |
-| Dead Hang Pro \| Hands-Free Grip Timer | <https://apps.garmin.com/apps/4f498f82-167f-41a7-8623-ad3add1e43d6> |
+| Dead Hang Pro: Grip Strength & Longevity Timer | <https://apps.garmin.com/apps/4f498f82-167f-41a7-8623-ad3add1e43d6> |
